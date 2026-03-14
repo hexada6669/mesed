@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="header-top">
+                <h1>todo</h1>
+                <span class="date-display"></span>
+            </div>
+            <div class="input-row">
+                <input type="text" id="taskInput" placeholder="Что нужно сделать?" maxlength="120" autocomplete="off">
+                <button id="addBtn">+</button>
+            </div>
+        </header>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="active">Активные</button>
+            <button class="filter-btn" data-filter="done">Выполненные</button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <div class="empty-state" id="emptyState">
+            <div class="empty-icon">✓</div>
+            <p>Список пуст</p>
+        </div>
+
+        <footer class="footer" id="footer">
+            <span id="counter"></span>
+            <button id="clearBtn">Очистить всё</button>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
